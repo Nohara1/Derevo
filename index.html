@@ -1,0 +1,659 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Derevo — Многослойные 3D-панно из натурального дерева</title>
+  <meta name="description" content="Частная мастерская объёмных панно из дерева. Аниме, гик-культура, мультфильмы — лазерная резка и ручная покраска. Доставка по РБ.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preload" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Montserrat:wght@300;400;500;600&display=swap" as="style">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style/style.css">
+</head>
+<body>
+
+  <!-- ======================== HEADER ======================== -->
+  <header class="header" id="header">
+    <div class="header__container">
+
+      <a href="#" class="header__logo">
+        <svg class="header__logo-icon" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+          <polygon points="16,2 30,9 30,23 16,30 2,23 2,9" fill="none" stroke="currentColor" stroke-width="1.5"/>
+          <polygon points="16,8 24,12 24,20 16,24 8,20 8,12" fill="currentColor" opacity="0.25"/>
+        </svg>
+        <span class="header__logo-text">Derevo</span>
+      </a>
+
+      <nav class="header__nav" id="headerNav" aria-label="Основная навигация">
+        <ul class="header__nav-list">
+          <li class="header__nav-item">
+            <a href="#gallery" class="header__nav-link">Галерея</a>
+          </li>
+          <li class="header__nav-item">
+            <a href="#reviews" class="header__nav-link">Отзывы</a>
+          </li>
+          <li class="header__nav-item">
+            <a href="#pricing" class="header__nav-link">Цены</a>
+          </li>
+          <li class="header__nav-item">
+            <a href="#about" class="header__nav-link">О мастере</a>
+          </li>
+          <li class="header__nav-item">
+            <a href="#workflow" class="header__nav-link">Процесс</a>
+          </li>
+          <li class="header__nav-item">
+            <a href="#faq" class="header__nav-link">FAQ</a>
+          </li>
+        </ul>
+      </nav>
+
+      <a href="https://t.me/+375447343233" class="header__cta btn btn--outline" target="_blank" rel="noopener noreferrer">
+        <svg class="btn__icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.562 8.248-2.018 9.508c-.145.658-.537.818-1.084.508l-3-2.21-1.447 1.394c-.16.16-.295.295-.605.295l.213-3.053 5.56-5.023c.242-.213-.054-.333-.373-.12l-6.871 4.326-2.962-.924c-.643-.204-.657-.643.136-.953l11.57-4.461c.537-.194 1.006.131.881.713z"/>
+        </svg>
+        <span class="header__cta-label">Написать в Telegram</span>
+      </a>
+
+      <button class="header__burger" id="headerBurger" aria-label="Открыть меню" aria-expanded="false" aria-controls="headerNav">
+        <span class="header__burger-line"></span>
+        <span class="header__burger-line"></span>
+        <span class="header__burger-line"></span>
+      </button>
+
+    </div>
+  </header>
+
+  <!-- ======================== HERO ======================== -->
+  <section class="hero">
+    <div class="hero__container">
+
+      <div class="hero__content">
+        <p class="hero__label">Ручная работа · Натуральное дерево · Уникальность</p>
+        <h1 class="hero__title">
+          Многослойный<br>
+          <em>3D-арт</em> из живого<br>
+          дерева
+        </h1>
+        <p class="hero__subtitle">
+          Каждое панно — история, рассказанная слоями фанеры. Экологичные материалы, лазерная точность и рука мастера в каждом миллиметре.
+        </p>
+        <div class="hero__actions">
+          <a href="https://t.me/+375447343233" class="btn btn--primary btn--large" target="_blank" rel="noopener noreferrer">
+            Заказать в Telegram
+          </a>
+          <a href="#gallery" class="hero__scroll-link">
+            Посмотреть работы
+            <svg viewBox="0 0 16 16" fill="none" aria-hidden="true">
+              <path d="M8 3v10M3 8l5 5 5-5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="hero__visual">
+        <div class="hero__image-wrap">
+          <img src="./images/main.png" alt="Многослойное 3D-панно из натурального дерева" class="hero__image" width="900" height="1200" loading="lazy">
+          <div class="hero__tag">
+            <svg viewBox="0 0 16 16" fill="none" aria-hidden="true" width="12" height="12">
+              <path d="M8 1l1.545 3.13L13 4.72l-2.5 2.435.59 3.44L8 8.865l-3.09 1.73.59-3.44L3 4.72l3.455-.59z" fill="currentColor"/>
+            </svg>
+            Ручная работа
+          </div>
+        </div>
+      </div>
+
+    </div>
+    <div class="hero__scroll-indicator" aria-hidden="true">
+      <span class="hero__scroll-line"></span>
+    </div>
+  </section>
+
+  <!-- ======================== GALLERY ======================== -->
+  <section class="gallery" id="gallery">
+    <div class="gallery__container">
+
+      <div class="gallery__header">
+        <p class="gallery__eyebrow">Портфолио</p>
+        <h2 class="gallery__title">Наши работы</h2>
+        <p class="gallery__subtitle">Аниме, гик-культура, мультфильмы — воплощаем любой образ в дереве</p>
+      </div>
+
+      <div class="gallery__grid">
+
+        <div class="gallery__item gallery__item--1">
+          <div class="gallery__card">
+            <div class="gallery__thumb gallery__thumb--1"></div>
+            <div class="gallery__overlay">
+              <span class="gallery__overlay-tag">Аниме</span>
+              <p class="gallery__overlay-title">Атака Титанов</p>
+              <p class="gallery__overlay-meta">7 слоёв  · 40×60 см</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="gallery__item gallery__item--2">
+          <div class="gallery__card">
+            <div class="gallery__thumb gallery__thumb--2"></div>
+            <div class="gallery__overlay">
+              <span class="gallery__overlay-tag">Аниме</span>
+              <p class="gallery__overlay-title">Наруто</p>
+              <p class="gallery__overlay-meta">5 слоёв · 30×40 см</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="gallery__item gallery__item--3">
+          <div class="gallery__card">
+            <div class="gallery__thumb gallery__thumb--3"></div>
+            <div class="gallery__overlay">
+              <span class="gallery__overlay-tag">Комиксы</span>
+              <p class="gallery__overlay-title">Batman</p>
+              <p class="gallery__overlay-meta">6 слоёв · 35×50 см</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="gallery__item gallery__item--4">
+          <div class="gallery__card">
+            <div class="gallery__thumb gallery__thumb--4"></div>
+            <div class="gallery__overlay">
+              <span class="gallery__overlay-tag">Sci-Fi</span>
+              <p class="gallery__overlay-title">Звёздные Войны</p>
+              <p class="gallery__overlay-meta">9 слоёв · 50×70 см</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="gallery__item gallery__item--5">
+          <div class="gallery__card">
+            <div class="gallery__thumb gallery__thumb--5"></div>
+            <div class="gallery__overlay">
+              <span class="gallery__overlay-tag">Аниме</span>
+              <p class="gallery__overlay-title">Мой сосед Тоторо</p>
+              <p class="gallery__overlay-meta">5 слоёв · 30×40 см</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="gallery__item gallery__item--6">
+          <div class="gallery__card">
+            <div class="gallery__thumb gallery__thumb--6"></div>
+            <div class="gallery__overlay">
+              <span class="gallery__overlay-tag">Sci-Fi</span>
+              <p class="gallery__overlay-title">Мандалорец</p>
+              <p class="gallery__overlay-meta">8 слоёв · 40×55 см</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================== REVIEWS ======================== -->
+  <section class="reviews" id="reviews">
+    <div class="reviews__container">
+
+      <div class="reviews__header">
+        <p class="reviews__eyebrow">Живые впечатления</p>
+        <h2 class="reviews__title">Эмоции в объеме</h2>
+        <p class="reviews__subtitle">Фотографии наших работ в ваших интерьерах</p>
+      </div>
+
+      <div class="reviews__track">
+
+        <article class="reviews__card" data-rotate="-3">
+          <div class="reviews__card-photo reviews__card-photo--1"></div>
+          <div class="reviews__card-body">
+            <p class="reviews__card-rating" aria-label="5 звёзд">★★★★★</p>
+            <p class="reviews__card-text">«Заказывал Микасу — вживую эти 7 слоёв выглядят просто отвал башки! Упаковали как в космос.»</p>
+            <p class="reviews__card-name">— Алексей К.</p>
+          </div>
+        </article>
+
+        <article class="reviews__card" data-rotate="2">
+          <div class="reviews__card-photo reviews__card-photo--2"></div>
+          <div class="reviews__card-body">
+            <p class="reviews__card-rating" aria-label="5 звёзд">★★★★★</p>
+            <p class="reviews__card-text">«Подарила мужу панно с Бэтменом — он в восторге от детализации и запаха дерева!»</p>
+            <p class="reviews__card-name">— Маша В.</p>
+          </div>
+        </article>
+
+        <article class="reviews__card" data-rotate="-1.5">
+          <div class="reviews__card-photo reviews__card-photo--3"></div>
+          <div class="reviews__card-body">
+            <p class="reviews__card-rating" aria-label="5 звёзд">★★★★★</p>
+            <p class="reviews__card-text">«Взял Звёздные войны для гостиной. Теперь все гости спрашивают, где заказывал!»</p>
+            <p class="reviews__card-name">— Дмитрий Л.</p>
+          </div>
+        </article>
+
+        <article class="reviews__card" data-rotate="3">
+          <div class="reviews__card-photo reviews__card-photo--4"></div>
+          <div class="reviews__card-body">
+            <p class="reviews__card-rating" aria-label="5 звёзд">★★★★★</p>
+            <p class="reviews__card-text">«Брала Тоторо для детской. Качество выше всяких похвал, плюс запах настоящего дерева!»</p>
+            <p class="reviews__card-name">— Анна С.</p>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================== PRICING ======================== -->
+  <section class="pricing" id="pricing">
+    <div class="pricing__container">
+
+      <div class="pricing__header">
+        <p class="pricing__eyebrow">Форматы и стоимость</p>
+        <h2 class="pricing__title">Форматы для любого интерьера</h2>
+        <p class="pricing__subtitle">Выберите размер — остальное берём на себя</p>
+      </div>
+
+      <div class="pricing__cards">
+
+        <article class="pricing__card">
+          <div class="pricing__card-top">
+            <p class="pricing__card-label">Для дома и подарка</p>
+            <h3 class="pricing__card-name">Настольный Арт</h3>
+            <p class="pricing__card-desc">Идеально для рабочего стола или полки. Компактный формат — максимум характера.</p>
+          </div>
+          <ul class="pricing__features" aria-label="Включено">
+            <li class="pricing__feature">
+              <svg class="pricing__feature-icon" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8l3.5 3.5L13 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              Размер А3
+            </li>
+            <li class="pricing__feature">
+              <svg class="pricing__feature-icon" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8l3.5 3.5L13 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              5–7 слоёв берёзовой фанеры
+            </li>
+            <li class="pricing__feature">
+              <svg class="pricing__feature-icon" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8l3.5 3.5L13 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              Ручная акриловая покраска
+            </li>
+            <li class="pricing__feature">
+              <svg class="pricing__feature-icon" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8l3.5 3.5L13 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              Крафтовая упаковка
+            </li>
+          </ul>
+          <div class="pricing__card-bottom">
+            <div class="pricing__price">
+              <span class="pricing__price-from">от</span>
+              <span class="pricing__price-value">90</span>
+              <span class="pricing__price-currency">BYN</span>
+            </div>
+            <a href="https://t.me/+375447343233" class="btn btn--outline pricing__cta" target="_blank" rel="noopener noreferrer">Обсудить заказ</a>
+          </div>
+        </article>
+
+        <article class="pricing__card pricing__card--accent">
+          <div class="pricing__card-badge">Популярный выбор</div>
+          <div class="pricing__card-top">
+            <p class="pricing__card-label">Главный акцент комнаты</p>
+            <h3 class="pricing__card-name">Настенный Премиум</h3>
+            <p class="pricing__card-desc">Масштабное полотно, которое становится центром интерьера и захватывает взгляд с порога.</p>
+          </div>
+          <ul class="pricing__features" aria-label="Включено">
+            <li class="pricing__feature">
+              <svg class="pricing__feature-icon" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8l3.5 3.5L13 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              Размеры до 80×60 см
+            </li>
+            <li class="pricing__feature">
+              <svg class="pricing__feature-icon" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8l3.5 3.5L13 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              До 10 слоёв берёзовой фанеры
+            </li>
+            <li class="pricing__feature">
+              <svg class="pricing__feature-icon" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8l3.5 3.5L13 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              Ручная акриловая покраска + лак
+            </li>
+            <li class="pricing__feature">
+              <svg class="pricing__feature-icon" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3 8l3.5 3.5L13 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              Крепление на стену в комплекте
+            </li>
+          </ul>
+          <div class="pricing__card-bottom">
+            <div class="pricing__price">
+              <span class="pricing__price-from">от</span>
+              <span class="pricing__price-value">250</span>
+              <span class="pricing__price-currency">BYN</span>
+            </div>
+            <a href="https://t.me/+375447343233" class="btn btn--primary pricing__cta" target="_blank" rel="noopener noreferrer">Обсудить заказ</a>
+          </div>
+        </article>
+
+      </div>
+
+      <p class="pricing__note">Индивидуальный размер и сложность — обсудим отдельно. Финальная стоимость зависит от дизайна и количества слоёв.</p>
+
+    </div>
+  </section>
+
+  <!-- ======================== ABOUT ======================== -->
+  <section class="about" id="about">
+    <div class="about__container">
+
+      <div class="about__photo-wrap">
+        <div class="about__photo">
+          <img src="./images/about.jpg" alt="Максим — основатель мастерской Derevo" width="900" height="1200" loading="lazy">
+        </div>
+        <div class="about__photo-badge">Основатель мастерской</div>
+      </div>
+
+      <div class="about__content">
+        <p class="about__eyebrow">О мастере</p>
+        <h2 class="about__title">Привет! Меня зовут Максим</h2>
+        <div class="about__text">
+          <p class="about__text-lead">Мне 26 лет, и я основатель этой мастерской.</p>
+          <p>Всё началось с простого увлечения. В детстве я, как и многие, обожал аниме, комиксы и крутые мультфильмы. Эти нарисованные миры казались невероятными, и мне всегда хотелось перенести частичку этой магии в реальную жизнь, сделать её осязаемой. Спустя годы это детское вдохновение переросло во что-то гораздо большее — в дело</p>
+          <p>Сейчас в моей мастерской работает собственный лазерный станок, на котором я создаю этот многослойный 3D-арт. Я беру знакомых и любимых героев, бережно разбираю их образы на слои, с точностью до миллиметра вырезаю из дерева, а затем вручную крашу и собираю воедино.</p>
+          <p>Для меня это не просто производство декора. Это возможность создавать по-настоящему крутые, тактильные вещи с душой для таких же фанатов гик-культуры, как и я.</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ======================== WORKFLOW ======================== -->
+  <section class="workflow" id="workflow">
+    <div class="workflow__container">
+
+      <div class="workflow__header">
+        <p class="workflow__eyebrow">Как мы работаем</p>
+        <h2 class="workflow__title">От листа фанеры<br><em>до искусства</em></h2>
+      </div>
+
+      <ul class="workflow__stack">
+
+        <li class="workflow__card workflow__card--1">
+          <span class="workflow__card-num" aria-hidden="true">01</span>
+          <div class="workflow__card-body">
+            <div class="workflow__card-content">
+              <h3 class="workflow__card-title">Отборная древесина</h3>
+              <p class="workflow__card-text">Закупаем лучшую берёзовую фанеру без сучков. Только экологически чистые сорта, которые не дадут трещин и проживут десятилетия.</p>
+            </div>
+            <div class="workflow__card-image" aria-hidden="true">
+              <img src="./images/workflow-1.webp" alt="">
+            </div>
+          </div>
+        </li>
+
+        <li class="workflow__card workflow__card--2">
+          <span class="workflow__card-num" aria-hidden="true">02</span>
+          <div class="workflow__card-body">
+            <div class="workflow__card-content">
+              <h3 class="workflow__card-title">Лазерная точность</h3>
+              <p class="workflow__card-text">Лазер с ювелирной точностью вырезает каждую деталь до 0.1 мм. Ни один нож не добьётся такой чистоты линий.</p>
+            </div>
+            <div class="workflow__card-image" aria-hidden="true">
+              <img src="./images/workflow-2.webp" alt="">
+            </div>
+          </div>
+        </li>
+
+        <li class="workflow__card workflow__card--3">
+          <span class="workflow__card-num" aria-hidden="true">03</span>
+          <div class="workflow__card-body">
+            <div class="workflow__card-content">
+              <h3 class="workflow__card-title">Ручная покраска</h3>
+              <p class="workflow__card-text">Шлифуем и красим каждый слой акриловыми красками. Градиенты, тени, блики — всё наносится вручную.</p>
+            </div>
+            <div class="workflow__card-image" aria-hidden="true">
+              <img src="./images/workflow-3.jpg" alt="">
+            </div>
+          </div>
+        </li>
+
+        <li class="workflow__card workflow__card--4">
+          <span class="workflow__card-num" aria-hidden="true">04</span>
+          <div class="workflow__card-body">
+            <div class="workflow__card-content">
+              <h3 class="workflow__card-title">Рождение объёма</h3>
+              <p class="workflow__card-text">Бережно собираем и склеиваем слои в единое 3D-панно. Каждый слой занимает своё точное место в глубине.</p>
+            </div>
+            <div class="workflow__card-image" aria-hidden="true">
+              <img src="./images/workflow-4.jpg" alt="">
+            </div>
+          </div>
+        </li>
+
+        <li class="workflow__card workflow__card--5">
+          <span class="workflow__card-num" aria-hidden="true">05</span>
+          <div class="workflow__card-body">
+            <div class="workflow__card-content">
+              <h3 class="workflow__card-title">Крафтовая упаковка</h3>
+              <p class="workflow__card-text">Пупырчатая плёнка, гофрокартон и крафт-бумага. Панно переживёт любую дорогу без единой царапины.</p>
+            </div>
+            <div class="workflow__card-image" aria-hidden="true">
+              <img src="./images/workflow-5.webp" alt="">
+            </div>
+          </div>
+        </li>
+
+        <li class="workflow__card workflow__card--6">
+          <span class="workflow__card-num" aria-hidden="true">06</span>
+          <div class="workflow__card-body">
+            <div class="workflow__card-content">
+              <h3 class="workflow__card-title">Прямо к вам</h3>
+              <p class="workflow__card-text">Быстрая и безопасная доставка по всей Беларуси. Трек-номер и фото упаковки — в тот же день.</p>
+            </div>
+            <div class="workflow__card-image" aria-hidden="true">
+              <img src="./images/workflow-6.webp" alt="">
+            </div>
+          </div>
+        </li>
+
+      </ul>
+    </div>
+  </section>
+
+  <!-- ======================== FAQ ======================== -->
+  <section class="faq" id="faq">
+    <div class="faq__container">
+
+      <div class="faq__header">
+        <p class="faq__eyebrow">Отвечаем на вопросы</p>
+        <h2 class="faq__title">Частые вопросы</h2>
+      </div>
+
+      <div class="faq__list" role="list">
+
+        <div class="faq__item" role="listitem">
+          <button class="faq__question" aria-expanded="false">
+            <span class="faq__question-text">Сколько времени занимает изготовление панно?</span>
+            <span class="faq__icon" aria-hidden="true">
+              <span class="faq__icon-line faq__icon-line--h"></span>
+              <span class="faq__icon-line faq__icon-line--v"></span>
+            </span>
+          </button>
+          <div class="faq__answer" role="region">
+            <div class="faq__answer-inner">
+              <p>Стандартный срок изготовления — от 7 до 14 рабочих дней в зависимости от сложности и количества слоёв. Для крупных или детализированных заказов срок может достигать 21 дня. Мы всегда согласовываем дедлайн перед началом работы.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="faq__item" role="listitem">
+          <button class="faq__question" aria-expanded="false">
+            <span class="faq__question-text">Можно ли заказать панно по своему эскизу или фото?</span>
+            <span class="faq__icon" aria-hidden="true">
+              <span class="faq__icon-line faq__icon-line--h"></span>
+              <span class="faq__icon-line faq__icon-line--v"></span>
+            </span>
+          </button>
+          <div class="faq__answer" role="region">
+            <div class="faq__answer-inner">
+              <p>Конечно! Мы работаем как с готовыми изображениями, так и создаём авторский дизайн с нуля. Пришлите референс, фото или опишите идею — художник разработает чертёж и согласует его с вами перед запуском.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="faq__item" role="listitem">
+          <button class="faq__question" aria-expanded="false">
+            <span class="faq__question-text">Из каких материалов делаются панно?</span>
+            <span class="faq__icon" aria-hidden="true">
+              <span class="faq__icon-line faq__icon-line--h"></span>
+              <span class="faq__icon-line faq__icon-line--v"></span>
+            </span>
+          </button>
+          <div class="faq__answer" role="region">
+            <div class="faq__answer-inner">
+              <p>Только берёзовая фанера сорта BB/BB без сучков на лицевой стороне. Покраска — профессиональными акриловыми красками или водными морилками. Финиш — матовый или полуглянцевый лак. Все материалы экологически безопасны.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="faq__item" role="listitem">
+          <button class="faq__question" aria-expanded="false">
+            <span class="faq__question-text">Осуществляете ли вы доставку?</span>
+            <span class="faq__icon" aria-hidden="true">
+              <span class="faq__icon-line faq__icon-line--h"></span>
+              <span class="faq__icon-line faq__icon-line--v"></span>
+            </span>
+          </button>
+          <div class="faq__answer" role="region">
+            <div class="faq__answer-inner">
+              <p>Да, доставляем по всей Беларуси через Европочту и Белпочту. В Минске доступна курьерская доставка. Каждое панно надёжно упаковывается в несколько слоёв защитного материала.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="faq__item" role="listitem">
+          <button class="faq__question" aria-expanded="false">
+            <span class="faq__question-text">Как происходит оплата?</span>
+            <span class="faq__icon" aria-hidden="true">
+              <span class="faq__icon-line faq__icon-line--h"></span>
+              <span class="faq__icon-line faq__icon-line--v"></span>
+            </span>
+          </button>
+          <div class="faq__answer" role="region">
+            <div class="faq__answer-inner">
+              <p>Работа начинается после предоплаты 50%. Остаток вносится после согласования готовой работы (отправляем фото) и перед отправкой. Оплата через ЕРИП или перевод на карту.</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================== CTA BLOCK ======================== -->
+  <section class="cta-block">
+    <div class="cta-block__container">
+      <h2 class="cta-block__title">Готовы воплотить вашу идею в дереве?</h2>
+      <p class="cta-block__subtitle">Напишите мне в Telegram. Мы обсудим детали, выберем размер и я проконсультирую вас по эскизу.</p>
+      <a href="https://t.me/+375447343233" class="btn cta-block__btn" target="_blank" rel="noopener noreferrer">
+        <svg class="btn__icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.562 8.248-1.97 9.289c-.145.658-.537.818-1.084.508l-3-2.21-1.447 1.394c-.16.16-.295.295-.605.295l.213-3.053 5.56-5.023c.242-.213-.054-.333-.373-.12l-6.871 4.326-2.962-.924c-.643-.204-.657-.643.136-.953l11.57-4.461c.537-.194 1.006.131.833.932z"/>
+        </svg>
+        Обсудить проект
+      </a>
+    </div>
+  </section>
+
+  <!-- ======================== FOOTER ======================== -->
+  <footer class="footer" id="contacts">
+    <div class="footer__container">
+
+      <div class="footer__top">
+
+        <div class="footer__brand">
+          <a href="#" class="footer__logo">
+            <svg class="footer__logo-icon" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+              <polygon points="16,2 30,9 30,23 16,30 2,23 2,9" fill="none" stroke="currentColor" stroke-width="1.5"/>
+              <polygon points="16,8 24,12 24,20 16,24 8,20 8,12" fill="currentColor" opacity="0.3"/>
+            </svg>
+            <span class="footer__logo-text">Derevo</span>
+          </a>
+          <p class="footer__brand-desc">
+            Мастерская объёмных 3D-панно из натурального дерева. Гик-культура, аниме, мультфильмы — в каждом миллиметре ручной работы.
+          </p>
+        </div>
+
+        <div class="footer__contacts">
+          <h3 class="footer__col-title">Связаться</h3>
+          <ul class="footer__contact-list">
+            <li class="footer__contact-item">
+              <a href="https://t.me/+375447343233" class="footer__contact-link" target="_blank" rel="noopener noreferrer">
+                <svg class="footer__contact-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.562 8.248-2.018 9.508c-.145.658-.537.818-1.084.508l-3-2.21-1.447 1.394c-.16.16-.295.295-.605.295l.213-3.053 5.56-5.023c.242-.213-.054-.333-.373-.12l-6.871 4.326-2.962-.924c-.643-.204-.657-.643.136-.953l11.57-4.461c.537-.194 1.006.131.881.713z"/>
+                </svg>
+                Telegram
+              </a>
+            </li>
+            <li class="footer__contact-item">
+              <a href="https://instagram.com/derevo_workshop" class="footer__contact-link" target="_blank" rel="noopener noreferrer">
+                <svg class="footer__contact-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+                </svg>
+                Instagram
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        <div class="footer__delivery">
+          <h3 class="footer__col-title">Доставка по РБ</h3>
+          <p class="footer__delivery-desc">Упаковываем надёжно — каждое панно доедет в идеальном состоянии.</p>
+          <ul class="footer__delivery-list">
+            <li class="footer__delivery-item">Европочта</li>
+            <li class="footer__delivery-item">Белпочта</li>
+            <li class="footer__delivery-item">Курьер по Минску</li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div class="footer__bottom">
+        <p class="footer__copy">© 2026 Derevo Workshop. Все работы уникальны и защищены авторским правом.</p>
+        <p class="footer__tagline">Сделано с любовью к дереву</p>
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- ======================== LIGHTBOX ======================== -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Просмотр работы" aria-hidden="true">
+
+    <button class="lightbox__close" id="lightboxClose" aria-label="Закрыть">
+      <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+        <path d="M18 6L6 18M6 6l12 12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+      </svg>
+    </button>
+
+    <button class="lightbox__nav lightbox__nav--prev" id="lightboxPrev" aria-label="Предыдущая работа">
+      <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+        <path d="M15 18l-6-6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    </button>
+
+    <div class="lightbox__inner">
+      <div class="lightbox__media" id="lightboxMedia"></div>
+      <div class="lightbox__caption">
+        <span class="lightbox__caption-tag" id="lightboxTag"></span>
+        <p class="lightbox__caption-title" id="lightboxTitle"></p>
+        <p class="lightbox__caption-meta" id="lightboxMeta"></p>
+      </div>
+    </div>
+
+    <button class="lightbox__nav lightbox__nav--next" id="lightboxNext" aria-label="Следующая работа">
+      <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+        <path d="M9 18l6-6-6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    </button>
+
+    <div class="lightbox__counter">
+      <span id="lightboxCurrent">1</span>&nbsp;/&nbsp;<span id="lightboxTotal">6</span>
+    </div>
+
+  </div>
+
+  <!-- GSAP CDN -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="./script/script.js" defer></script>
+
+</body>
+</html>
